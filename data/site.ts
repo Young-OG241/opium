@@ -3,8 +3,8 @@ export const salonInfo = {
   name: "Opium Nail Addict",
   tagline: "Manucure & pédicure, à votre image.",
   city: "Libreville, Gabon",
-  whatsappNumber: "24106317160", // format international sans le "+" ni espaces
-  phoneDisplay: "+241 06 31 71 60",
+  whatsappNumber: "24174474204", // format international sans le "+" ni espaces
+  phoneDisplay: "+241 74474204",
 };
 
 // Les deux prestations proposées dans le formulaire de réservation.
